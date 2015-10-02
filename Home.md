@@ -1,1 +1,2 @@
-Welcome to the discourse-course wiki!
+List of pages
+- [Interesting Discourse URLs](Interesting-discourse-API-URLs)
